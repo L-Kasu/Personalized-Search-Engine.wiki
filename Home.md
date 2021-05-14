@@ -1,10 +1,10 @@
 # Personalized Search Engine: Code Style Guide
 
-## Function Naming
+### Function Naming
 lower case, spacing with underscore
 
-## Variable Naming
+### Variable Naming
 lower case, spacing with underscore
 
-## Class Naming
+### Class Naming
 first letter upper case, rest lower case
