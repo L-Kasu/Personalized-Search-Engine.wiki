@@ -19,7 +19,7 @@ Format: 1.2.3
 - 2: improvements, new functionalities
 - 3: resolved errors, code style changes
 #### Pre-Release Versions
-Format: x0.12
+Format: x0.1.2
 - x: type of pre-release; a for alpha (wip), b for beta (feature complete)
 - 1: improvements, new functionalities
 - 2: resolved errors, code style changes
