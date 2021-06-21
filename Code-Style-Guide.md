@@ -1,4 +1,4 @@
-# General Guidelines
+## General Guidelines
 
 ### Function/Method Naming
 - lower case, spacing with underscore
