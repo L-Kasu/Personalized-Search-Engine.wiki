@@ -10,13 +10,12 @@ or
 initialise EVERY _tkinter object_ that you create!
 
 Like so:
-
-`self.lower_frame = None
-    lower_frame(self, self.master)`
+`self.lower_frame = None`
+`lower_frame(self, self.master)`
 
 
 put EVERY _tkinter object_ in the corresponding file
-e.g. frames go to gui/builder_toolbox/tkinter_objects/frames.py
+- e.g. frames go to gui/builder_toolbox/tkinter_objects/frames.py
 
 
 EVERY _tkinter object_ gets at least TWO inputs
@@ -27,7 +26,6 @@ EVERY _tkinter object_ gets at least TWO inputs
 EVERY _tkinter object_ gets THE EXACT SAME name as the tkinter widget it creates
 
 Like so:
-
-`def lower_frame(self, location):
-    self.lower_frame = Frame(location, bg=col_bg)
-    self.lower_frame.pack(side=BOTTOM, fill=BOTH, expand=True)`
+`def lower_frame(self, location):`
+`self.lower_frame = Frame(location, bg=col_bg)`
+`self.lower_frame.pack(side=BOTTOM, fill=BOTH, expand=True)`
