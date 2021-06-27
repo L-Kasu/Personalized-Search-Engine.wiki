@@ -1,4 +1,4 @@
-# tkinter object
+## tkinter object
 a _tkinter object_ is a function that either
 - creates ONE tkinter widget
 
@@ -8,7 +8,7 @@ or
 ***
 
 
-initialise EVERY _tkinter object_ that you create!
+initialise EVERY _tkinter object_ that you create
 
 Like so:
 
