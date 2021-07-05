@@ -8,7 +8,7 @@ or
 ***
 
 
-initialise EVERY _tkinter object_ that you create
+initialise EVERY _tkinter object_ that you create _in the class file_
 
 Like so:
 
