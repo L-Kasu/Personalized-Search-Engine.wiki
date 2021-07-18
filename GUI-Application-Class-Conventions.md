@@ -26,3 +26,6 @@ put EVERY _tkinter object_ in the corresponding file
 
 EVERY _tkinter object_ gets at least a location (another _tkinter object_, typically a frame)
 ***
+
+if possible, use the generator functions (`default_*`) to create toplevel _tkinter objects_
+***
