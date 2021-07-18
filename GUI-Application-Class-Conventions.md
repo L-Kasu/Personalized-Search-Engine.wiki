@@ -1,10 +1,10 @@
 ## tkinter object
 a _tkinter object_ is a function that either
-- creates ONE tkinter widget (toplevel)
+- creates ONE tkinter widget, e.g. button, radiobutton, label, optionmenu,... (toplevel)
 
 or
 
-- acts as a container for ONE tkinter widget and one or more _tkinter objects_ (non toplevel)
+- acts as a container for ONE tkinter widget and one or more _tkinter objects_, e.g. frame, Toplevel,... (non toplevel)
 ***
 
 
