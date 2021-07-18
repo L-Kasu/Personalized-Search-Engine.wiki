@@ -17,9 +17,6 @@ Like so:
 `lower_frame(self, self.master)`
 ***
 
-if possible, use the generator functions for toplevel _tkinter object_ (default_*)
-***
-
 put EVERY _tkinter object_ in the corresponding file
 - e.g. frames go to gui/builder_toolbox/tkinter_objects/frames.py
 ***
